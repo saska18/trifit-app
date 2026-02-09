@@ -17,7 +17,7 @@ function Login() {
       return;
     }
 
-    login(email);        // 🔐 čuvamo korisnika
+    login(email,password);       // 🔐 čuvamo korisnika
     navigate("/");       // vrati na home
   };
 
@@ -45,7 +45,7 @@ function Login() {
             onChange={(e) => setPassword(e.target.value)}
           />
 
-          <button type="submit" className="auth-btn">Log in</button>
+          <button type="submit" className="auth-btn" >Log in</button>
 
           <p className="auth-switch">
             Don’t have an account?

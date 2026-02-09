@@ -1,7 +1,11 @@
 import "../styles/auth.css";
 import { Link } from "react-router-dom";
 
+
 function Signup() {
+
+
+  
   return (
     <div className="auth-page">
       <div className="auth-image">
