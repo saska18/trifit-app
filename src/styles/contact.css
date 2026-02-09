@@ -1,0 +1,72 @@
+.contact-page {
+  background-color: #8fa06b;
+  padding: 60px;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.contact-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 60px;
+}
+
+/* LEVA STRANA */
+.contact-left {
+  width: 40%;
+  color: black;
+}
+
+.contact-left h1 {
+  font-size: 48px;
+  margin-bottom: 30px;
+}
+
+.contact-left input,
+.contact-left textarea {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: none;
+  font-size: 16px;
+}
+
+.contact-left textarea {
+  height: 120px;
+  resize: none;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 14px;
+  background-color: #5e6b4b;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 18px;
+  cursor: pointer;
+  margin-bottom: 30px;
+}
+
+.contact-info p {
+  margin-bottom: 15px;
+}
+
+.socials {
+  display: flex;
+  gap: 20px;
+  font-size: 28px;
+}
+
+/* DESNA STRANA */
+.contact-right {
+  width: 50%;
+}
+
+.contact-right img {
+  width: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+}

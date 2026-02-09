@@ -1,0 +1,11 @@
+.home-products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  margin: 30px 80px;
+}
+
+.home-products-grid .product-card img {
+  height: 180px;
+  object-fit: contain;
+}

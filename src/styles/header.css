@@ -1,0 +1,68 @@
+.header {
+  height: 70px;
+  width: 100%;
+  background: #6b705c;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  box-sizing: border-box;
+}
+
+/* LOGO */
+.header-logo {
+  height: 45px;
+  object-fit: contain;
+}
+
+/* SEARCH */
+.header-center {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.header-center input {
+  width: 60%;
+  max-width: 450px;
+  padding: 10px 15px;
+  border-radius: 25px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+/* DESNA STRANA */
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.icon {
+  font-size: 20px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.cart-icon:hover {
+  transform: scale(1.1);
+}
+
+/* LOGIN LINK */
+.auth-link {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* SIGN UP BUTTON */
+.auth-btn {
+  background: white;
+  color: #6b705c;
+  padding: 8px 16px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+}
