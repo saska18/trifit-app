@@ -13,7 +13,7 @@ function Profile() {
     <>
       <div className="profile-page">
         {/* 👋 DOBRODOŠLICA */}
-        <h1 className="welcome-title">Welcome, {user.email} 👋</h1>
+        <h1 className="welcome-title">Welcome, {user.name} 👋</h1>
         <p className="welcome-sub">Here you can manage your profile and orders</p>
 
         <div className="profile-container">
