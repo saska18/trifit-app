@@ -1,5 +1,5 @@
 import "../styles/contact.css";
-import contactImg from "../assets/volleyball.jpg"; // stavi ovde tvoju sliku
+import contactImg from "../assets/volleyball.jpg"; 
 
 function Contact() {
   return (

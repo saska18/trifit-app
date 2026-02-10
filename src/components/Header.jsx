@@ -19,13 +19,13 @@ function Header() {
 
       {/* DESNO — IKONICE + AUTH */}
       <div className="header-right">
-        {/* 👤 PROFIL */}
+        
         <Link to="/profile" className="icon">👤</Link>
 
-        {/* ❤️ FAVOURITES */}
+        
         <Link to="/favourites" className="icon">❤️</Link>
 
-        {/* 🛒 KORPA */}
+       
         <Link to="/cart" className="icon cart-icon">🛒</Link>
 
         <Link to="/login" className="auth-link">Log in</Link>

@@ -17,7 +17,7 @@ function Login() {
       return;
     }
 
-    login(email,password);       // 🔐 čuvamo korisnika
+    login(email,password);       
     navigate("/");       // vrati na home
   };
 

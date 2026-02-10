@@ -3,7 +3,7 @@ import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom"; // useNavigate služi za preusmeravanje
 
 import "../styles/auth.css";
-import users from "../data/users"; // Importuj onaj tvoj niz
+import users from "../data/users"; 
 
 function Signup() {
 

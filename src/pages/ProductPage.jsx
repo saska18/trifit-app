@@ -1,6 +1,6 @@
 import { useParams } from "react-router-dom";
 import { useCart } from "../context/CartContext";
-import { useFavourites } from "../context/FavouritesContext"; // ❤️
+import { useFavourites } from "../context/FavouritesContext"; 
 import { useState } from "react";
 import products from "../data/products";
 import ProductCard from "../components/ProductCard";
@@ -10,7 +10,7 @@ import "../styles/productPage.css";
 function ProductPage() {
   const { id } = useParams();
   const { addToCart } = useCart(); 
-  const { addToFavourites } = useFavourites(); // ❤️
+  const { addToFavourites } = useFavourites(); 
 
   const product = products.find(p => p.id === Number(id));
 

@@ -1,7 +1,7 @@
 import "../styles/products.css";
 import Footer from "../components/Footer";
 import ProductCard from "../components/ProductCard";
-import products from "../data/products"; // 👈 UVOZ ZAJEDNIČKIH PROIZVODA
+import products from "../data/products"; 
 import { useState } from "react";
 
 function Products() {
@@ -9,6 +9,7 @@ function Products() {
 
   // 3. Filtriraj proizvode na osnovu cene
   const filteredProducts = products.filter(p => p.price <= maxPrice);
+
   return (
     <>
       <div className="products-page">

@@ -1,5 +1,6 @@
 import "../styles/navbar.css";
-import logo from "../assets/logo.jpg"; // your Trifit logo
+import logo from "../assets/logo.jpg"; 
+
 
 function Navbar() {
   return (
@@ -9,7 +10,8 @@ function Navbar() {
       </div>
 
       <div className="nav-center">
-        <input type="text" placeholder="Search..." />
+       <input type="text" placeholder="Search..." />
+       
       </div>
 
       <div className="nav-right">
